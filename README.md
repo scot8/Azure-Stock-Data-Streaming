@@ -1,6 +1,6 @@
 # Real-Time Stock Data Processing with Azure Event Hubs and Stream Analytics
 
-###Note: Codes, screenshots have been attached in seperate folders if require more investigation "codes", "screenshots"
+### Note: Codes, screenshots have been attached in seperate folders, if require more investigation, - "codes", "screenshots"
 
 ## Overview
 This project demonstrates the setup of a real-time data processing pipeline using **Azure Event Hubs**, **Azure Stream Analytics**, and **Azure Blob Storage**. The pipeline filters stock market data based on specific conditions and stores the results in Blob Storage for further use. The project consists of two tasks:
