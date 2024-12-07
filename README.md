@@ -180,13 +180,3 @@ Include the following screenshots:
 
 ---
 
-## Submission
-1. Commit the following to your private GitHub repository:
-   - `README.md` file with the full documentation.
-   - All screenshots.
-2. Share the private repository with the instructor (`ramymohamed10`).
-3. Provide the GitHub repository link as your answer.
-
----
-
-If you need further assistance or encounter issues, let me know!
