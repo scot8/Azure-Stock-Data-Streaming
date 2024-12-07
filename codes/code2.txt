@@ -1,0 +1,13 @@
+SELECT
+    symbol AS Symbol,
+    price.value AS Price,
+    high - low AS TradeRange,
+    volume AS Volume,
+    market_Cap.value AS MarketCapValue,
+    System.Timestamp AS EventTime
+INTO
+    [container1]
+FROM
+    [stockdata]
+WHERE
+    price.value > 20

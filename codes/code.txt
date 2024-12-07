@@ -1,0 +1,11 @@
+
+SELECT
+    symbol AS Symbol
+    price.value AS Price
+    System.Timestamp AS EventTime
+INTO
+    [container1]
+FROM
+    [stockdata]
+WHERE 
+    price.value > 30
